@@ -1,3 +1,0 @@
-# Welcome!
-
-This repo contains documentation describing our collaboration with the Census bureau, OMB, and the single audit community on the Federal Audit Clearinghouse (FAC). The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
