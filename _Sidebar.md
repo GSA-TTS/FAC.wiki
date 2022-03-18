@@ -17,6 +17,7 @@
 * [Timeline and deliverables]
 
 **Design resources**
+* [Federal single audit journey maps](https://app.mural.co/t/gsa6/m/gsa6/1558028931772/f8add22929beb592a3fd97fd344b3d7631fd0d29?sender=melissabraxton2796)
 * [User roles, goals, and needs statements]
 * [Figma FAC playground](https://www.figma.com/file/ty7iZnrnpBO5OlhRoDQd4m/FAC-Playground?node-id=1801%3A9179)
 * [As-is task flow in Mural](https://app.mural.co/t/gsa6/m/gsa6/1647625636085/7825fa5ead63ebb1b65eefab5ea20d24a8ab7c59?sender=melissabraxton2796)
