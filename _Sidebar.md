@@ -5,7 +5,7 @@
 
 **How we work**
 * [Roles]
-* [Team practices]
+* [Team practices](team-practices)
 * [Performance metrics]
 
 
