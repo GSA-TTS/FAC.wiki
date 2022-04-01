@@ -76,8 +76,8 @@ We also captured some of how we don't work best.
 We'd like to avoid ambiguity where we can. From where we sit today (20220331), there's still a lot of that. We can work together to try and reduce it, but there will probably be *more* ambiguity than we would like at the start. Patience as we navigate the transition from ambiguity to clarity is going to be required of all of us.
 
 * Uncertainty of consequences/evaluation
-* + Unclear/unaligned processes 
-* + Charting forward without a larger target/goal
+* `+` Unclear/unaligned processes 
+* `+` Charting forward without a larger target/goal
 
 This one kills all the fun for the team lead, but... *sigh*.
 
@@ -85,11 +85,11 @@ This one kills all the fun for the team lead, but... *sigh*.
 
 Let's try and be efficient with our meeting time. Time is kinda precious.
 
-* + No time to do the work
-* + Unstructured meetings
-* + I do not operate well in meetings without an agenda
+* `+` No time to do the work
+* `+` Unstructured meetings
+* `+` I do not operate well in meetings without an agenda
 * Too many meetings, with only small pocket times to get the work done
-* + All-day meetings
+* `+` All-day meetings
 * Meeting overload
 
 We recognize that w e're at the front of the GSA on this, and it isn't always clear where and when we have support from our leadership. This is especially because there is so much change happening within the organization. All we can do is do our best work the way we know how.
@@ -98,7 +98,7 @@ We recognize that w e're at the front of the GSA on this, and it isn't always cl
 
 Not sure what meta-comment to put on this one, but it's real, yo.
 
-* + Unequal or unrecognized "glue" work
+* `+` Unequal or unrecognized "glue" work
 
 Not sure which aspects of this are no good... there's so many possibilities. Perhaps it's the inefficiency of GDocs, or the complexity of collaboration... but, yeah. It's a thing.
 
@@ -106,7 +106,7 @@ Not sure which aspects of this are no good... there's so many possibilities. Per
 
 There are likely many levels at which we will be disempowered as a team throughout this process. However, we can, and should, strive to never disempower *each other*. (Or, *we can control what we can control*, and so, let's push back on it when it is external, and let's not create it when it's internal.)
 
-* + Disempowerment
+* `+` Disempowerment
 
 And, perhaps the worst of all:
 
