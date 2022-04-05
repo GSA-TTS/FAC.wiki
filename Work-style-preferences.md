@@ -17,3 +17,17 @@ I block Tuesday and Thursdays as "heads-down time." This is to block the casual 
 |     | B  | F  | F  | F  | A   | A   | Y   | A   |  A  | A   | Y  | B  | B  | B  | B  |
 | PST | 3A | 4A | 5A | 6A | 7A  | 8A  | 9A  | 10A | 11A | 12A | 1P | 2P | 3P | 4P | 5P |
 
+
+
+
+## @melissabraxton (design lead)
+
+I'm a morning person and am freshest in the first part of the day. Since most days start early, I usually wrap up a bit early local time. While I like to co-work, I also need blocks of focus time. I'm introverted and will be discombobulated at the end of a meeting-packed day, so I like to have quiet afternoons if I can. I appreciate feedback and will accept feedback in whatever form works for you.
+
+
+| PST | 6A | 7A | 8A | 9A | 10A | 11A | 12p | 1P  | 2P  | 3P  | 4P | 5P | 6P | 7P | 8P |
+| --- | -- | -- | -- | -- | --- | --- | --- | --- | --- | --- | -- | -- | -- | -- | -- |
+|     | B  | F  | F  | A  | A   | A   | A   | A   |  F  | F   | F  | B  | B  | B  | B  |
+| EST | 9A | 10A | 11A | 12p | 1p  | 2p  | 3p  | 4p | 5p | 6p | 7p | 8p | 9p | 10P | 11P |
+
+
