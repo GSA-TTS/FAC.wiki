@@ -31,3 +31,14 @@ I'm a morning person and am freshest in the first part of the day. Since most da
 | EST | 9A | 10A | 11A | 12p | 1p  | 2p  | 3p  | 4p | 5p | 6p | 7p | 8p | 9p | 10P | 11P |
 
 
+
+
+## @scottreuber (ux researcher & designer)
+
+I'm a morning person usually online by 8 am CST, if not earlier. Outside of extenuating circumstances, I do try to get offline by 4 pm so as to avoid burning myself out. As I will be working across various projects on the 10x side, my availability might be a little variable on certain days. I tend to have more energy earlier in the day and like Melissa I'm also quite introverted and that energy wanes as the day goes on.
+
+
+| PST | 6A | 7A | 8A | 9A | 10A | 11A | 12p | 1P  | 2P  | 3P  | 4P | 5P | 6P | 7P | 8P |
+| --- | -- | -- | -- | -- | --- | --- | --- | --- | --- | --- | -- | -- | -- | -- | -- |
+|     | F  | F  | A  | A  | Y   | A   | A   | F   |  F  | B   | B  | B  | B  | B  | B  |
+| EST | 9A | 10A | 11A | 12p | 1p  | 2p  | 3p  | 4p | 5p | 6p | 7p | 8p | 9p | 10P | 11P |
