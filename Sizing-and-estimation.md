@@ -32,6 +32,11 @@ Our backlog grooming between sprints in an increment is where we right-size what
 
 "Right sizing" will likely be an uncomfortable process of *saying no*. The skeleton must walk; that means it needs ligature and muscles... but perhaps not skin. Certainly not clothes... *someone, please revise this metaphor...*
 
+### Who does the right-sizing
+
+As part of sprint planning, the PO/PM advocates for users, and the Design and Engineering Leads say **no**. Their jobs are to try and do *as little work as possible*. 
+
+The spirit of this suggestion is that there need to be *more people in the room saying NO* that there are people in the room trying to say *yes*. It won't feel right. It doesn't feel right to suggest it... it feels... adversarial. My (PO/PM) concern, however, is that we will always want to do *more* for the users. We need to do *just enough* at this moment in time. Whatever gets us to that works for me.
 
 
 
