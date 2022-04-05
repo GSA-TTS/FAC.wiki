@@ -1,5 +1,3 @@
-# Team communication and tools
-
 There are external and internal aspects to this team's work.
 
 ## External
