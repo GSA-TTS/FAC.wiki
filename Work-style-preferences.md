@@ -1,8 +1,10 @@
 How and when we work best.
 
-Legend: **B**(usy), **F**(ocused), **A**(vailable), **P**(ossibly Eating)
+Legend: **F**(ocused),  **A**(vailable), **B**(usy), **Y**(MMV) 
 
-Team: please place your native timezone first in the table.
+(Y) is for... lunch, end-of-day decompress/focus, etc.
+
+Team: please place your native timezone first in the table. Add additional "alsos" if it makes sense.
 
 ## @jadudm (team lead/POC/PM, acting PO)
 
@@ -12,6 +14,6 @@ I block Tuesday and Thursdays as "heads-down time." This is to block the casual 
 
 | EST | 6A | 7A | 8A | 9A | 10A | 11A | 12A | 1P  | 2P  | 3P  | 4P | 5P | 6P | 7P | 8P |
 | --- | -- | -- | -- | -- | --- | --- | --- | --- | --- | --- | -- | -- | -- | -- | -- |
-|     | | B   | B/F | F | F  | F  | A   | A   | P   |  P  | A   | A   | A  | F  | B  | B  | B  |
+|     | B  | F  | F  | F  | A   | A   | Y   | A   |  A  | A   | Y  | B  | B  | B  | B  |
 | PST | 3A | 4A | 5A | 6A | 7A  | 8A  | 9A  | 10A | 11A | 12A | 1P | 2P | 3P | 4P | 5P |
 
