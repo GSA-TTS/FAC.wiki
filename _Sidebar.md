@@ -5,6 +5,7 @@
 
 **How we work**
 * [Roles]
+* [Team Communication & Tools](team-tools)
 * [Team practices](team-practices)
 * [Performance metrics]
 
