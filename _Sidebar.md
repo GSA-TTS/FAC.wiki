@@ -6,6 +6,7 @@
 **How we work**
 * [Roles]
 * [Team Communication & Tools](team-tools)
+* [Story Lifecycle](story-lifecycle)
 * [Team practices](team-practices)
 * [Performance metrics]
 
