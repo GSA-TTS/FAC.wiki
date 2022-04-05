@@ -5,6 +5,7 @@
 
 **How we work**
 * [Roles]
+* [Work style preferences](work-prefs)
 * [Team Communication & Tools](team-tools)
 * [Story Lifecycle](story-lifecycle)
 * [Team practices](team-practices)
