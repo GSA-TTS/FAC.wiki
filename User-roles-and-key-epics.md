@@ -8,7 +8,7 @@ Tribal Nations and Native Organizations have exemptions to the public presentati
 
 **As an auditor**, I need to verify when federal awards were used appropriately and/or identify and substantiate the potential waste, fraud and/or abuse of awarded funds so that I can alert funding agencies to risks and issues that require resolution. 
 
-Auditors are neutral third parties, often CPAs (not federal staff), hired by auditees to review their federal funding and expenditures. Auditors are not strictly individuals; there are often teams of auditors from a firm involved in packaging and submitting Single Audit reports to the FAC.
+Auditors are neutral third parties, often CPAs (not federal staff), hired by auditees to review their federal funding and expenditures. Auditors are not strictly individuals; there are often teams of auditors from a firm involved in packaging and submitting Single Audit Reports to the FAC.
 
 
 ## Data dissemination users
@@ -16,7 +16,7 @@ Auditors are neutral third parties, often CPAs (not federal staff), hired by aud
 
 Agency Audit Resolution Officials want to:
 * quickly assess grantee risk and resolve findings.
-* know when single audits are in the Federal Audit Clearinghouse so they can reach out grantees in a timely manner and resolve findings within the 60 day window.
+* know when single audits are in the Federal Audit Clearinghouse so they can reach out to grantees in a timely manner and resolve findings within the 60 day window.
 
 
 ### Additional data dissemination user groups that need to be further researched
