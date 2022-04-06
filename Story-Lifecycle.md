@@ -22,7 +22,7 @@ Participants: PO/PM, Design Lead
 
 ## Story Review / sprint planning
 
-At the start of each sprint, we review the stories groomed for implementation. 
+At the start of each sprint, we review the stories groomed for implementation. We aim to take on work that can be completed within one sprint. If a story seems like it'll need to span more than one sprint, that may be a sign that it needs to be broken into a smaller chunk of work. 
 
 ## Dev / research
  
@@ -42,10 +42,10 @@ One reviewer required for any pull request (both `test` and `staging`).
 
 Anyone can review; ad-hoc. Prefer velocity. Signal to the team in slack if you've waited more than two hours for a review.
 
-## User feedback
+## Stakeholder communication
 
-We will run bi-weekly, public demos. Those demos are working demos, and serve as a window into "how the sausage is made" with regards to product development.
+We bring users and stakeholders along in our process by running bi-weekly, public demos. Those demos are working meetings where we review the work we committed to during the sprint and what we produced; they serve as a window into "how the sausage is made" with regards to product development.
 
-User feedback will be through Touchpoints and email. Feedback is not necessarily conversational; we may not have time to respond to all user comments, and apologize for that, due to our abbreviated timeframe. (This practice should change as we shift from a focus on delivering a "MVP" to "ongoing modernization.")
+~User feedback will be through Touchpoints and email. Feedback is not necessarily conversational; we may not have time to respond to all user comments, and apologize for that, due to our abbreviated timeframe. (This practice should change as we shift from a focus on delivering a "MVP" to "ongoing modernization.")~
 
 Links and email addresses TBD.
