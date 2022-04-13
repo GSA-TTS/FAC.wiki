@@ -6,8 +6,8 @@ This repo contains documentation describing our work and collaboration with the 
 
 | When | What | Notes |
 | ---- | ---- | ----- |
-| Apr 8 | Sprint 1 Demo | Internal ← **YOU ARE HERE** |  
-| Apr 22 | Sprint 2 Demo | |
+| Apr 8 | Sprint 1 Demo | Internal  |  
+| Apr 22 | Sprint 2 Demo | ← **YOU ARE HERE** |
 | May 6 | Sprint 3 Demo | |
 | May 20 | Sprint 4 Demo | |
 | Jun 3 | Sprint 5 Demo | |
