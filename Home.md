@@ -15,9 +15,9 @@ This repo contains documentation describing our work and collaboration with the 
 | July 1 | Sprint 7 Demo | ATO FREEZE |
 | July 15 | Sprint 8 Demo | |
 | July 29 | Sprint 9 Demo | |
-| August 1 | GO, NO GO | Begin evaluation | 
+| August 1 | GO, DELAY | Begin evaluation | 
 | August 5 | Sprint 10 Demo | GO / DELAY? |
-| August 15 | GO, NO GO | Decision deadline |
+| August 15 | GO, DELAY | Decision deadline |
 | August 19 | Sprint 11 Demo | 
 | Sept 2 | Sprint 12 Demo |  |
 | Oct 1 | MVP LIVE | [Ok, Go!](https://youtu.be/qybUFnY7Y8w) | 
