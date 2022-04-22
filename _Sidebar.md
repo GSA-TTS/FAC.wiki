@@ -1,6 +1,6 @@
 **Home**
 * [Background](background)
-* [Product vision](product vision)
+* [Product vision](product-vision)
 
 **How we work**
 * [Roles]
