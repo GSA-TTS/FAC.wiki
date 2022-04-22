@@ -1,7 +1,6 @@
 **Home**
-* [Background]
-* [Problem statement]
-* [Product vision]
+* [Background](background)
+* [Product vision](product vision)
 
 **How we work**
 * [Roles]
