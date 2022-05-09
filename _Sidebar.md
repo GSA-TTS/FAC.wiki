@@ -6,7 +6,7 @@
 * [Roles]
 * [Work style preferences](work-prefs)
 * [Team Communication & Tools](team-tools)
-* [Story Lifecycle](story-lifecycle)
+* [Agile Process](agile-process)
 * [Sizing and estimation](sizing-estimation)
 * [Team practices](team-practices)
 * [Performance metrics]
