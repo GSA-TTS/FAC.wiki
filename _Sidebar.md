@@ -6,7 +6,7 @@
 * [Roles]
 * [Work style preferences](work-prefs)
 * [Team Communication & Tools](team-tools)
-* [Agile Process](agile-process)
+* [Agile Process](https://github.com/GSA-TTS/FAC/blob/main/docs/agile-process.md)
 * [Sizing and estimation](sizing-estimation)
 * [Team practices](team-practices)
 * [Performance metrics]
