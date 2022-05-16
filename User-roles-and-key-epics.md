@@ -46,11 +46,31 @@ Auditors are neutral third parties, often CPAs (not federal staff), often hired 
 
 ##  Agency Audit Resolution Officials
 
-**As an agency audit resolution official** I need to be made aware of potential waste, fraud and/or abuse of awarded funds so that I can collaborate with grantees to correct or resolve any issues and assess the risk of future awards to specific grantees.
+### Role
+Audit resolution officials oversee the resolution of single audit findings and program fiscal audit findings for their agency’s  sub-recipients of federal funds. They need to be made aware of potential waste, fraud and/or abuse of awarded funds so that they can collaborate with grantees to correct or resolve any issues and assess the risk of future awards to specific grantees. They accomplish this by using the FAC to download audit reports and forms, closely review the findings and corrective action plans within both to determine issues that  require further investigation and ensure that corrective action plans are initiated and completed.   
 
-Agency Audit Resolution Officials want to:
+### Goals
 * quickly assess grantee risk and resolve findings.
 * know when single audits are in the Federal Audit Clearinghouse so they can reach out to grantees in a timely manner and resolve findings within the 60 day window.
+* Follow up with grant recipients on audit findings to ensure appropriate and timely corrective actions are taken.
+* Meet audit resolution deadlines. 
+* Understand which entity an agency is responsible for.
+
+### Common FAC tasks
+* Find the audits for which my agency is responsible in the current year
+* Look at an auditee’s past audit submissions to see if there are findings similar to findings I'm working on resolving 
+* Search single audits by Auditee Name
+* Download audit forms, summary data, and reports 
+* Download complete audit data
+* Isolate federal award findings by the CFDA prefix of my agency
+* Review cognizant agency updates to see which agencies are cognizant for awards associated with particular agencies
+
+### Pain points
+* I have challenges in seeing when audits are late, which is important to helping me understand auditee risk. 
+* The EIN for an auditee is not always clear to me, auditees can have multiple. 
+* I am sifting through lengthy reports and finding relevant information is a challenge.
+* If my query returns too many results, I’m blocked from viewing them in the FAC interface. I have to either refine my search criteria or download the entire database, which is very large and hard to process. 
+
 
 
 
