@@ -16,7 +16,7 @@
 * [Proposed architecture]
 
 **Ongoing updates**
-* [Product roadmap](https://app.mural.co/t/gsa6/m/gsa6/1646336450605/6a77a27a287989f91e1c0dfbcf9be4dec6e49393?sender=melissabraxton2796)
+* [Product roadmap](https://github.com/GSA-TTS/FAC/blob/main/docs/product/roadmap.md)
 * [Timeline and deliverables]
 
 **Design**
@@ -27,5 +27,9 @@
 * [As-is task flow in Mural](https://app.mural.co/t/gsa6/m/gsa6/1647625636085/7825fa5ead63ebb1b65eefab5ea20d24a8ab7c59?sender=melissabraxton2796)
 * [US Web Design System](https://designsystem.digital.gov/components/overview/)
 * [Accessibility checklist](https://github.com/GSA-TTS/FAC/blob/main/docs/agile-process.md#quality-assurance)
+* [Sprint Adirondack research report out - GSA only](https://docs.google.com/document/d/1iuulBIkgRPeQKIinTN23B2pIOx17zvhzKe_2KwbxBCA/edit)
+* [Sprint Black Champion research report out - GSA only](https://docs.google.com/document/d/1QzHttmI8x3hJP28LZFS2_eyAeuJEMdy6ll5uIwScdXo/edit#heading=h.gcx7kvu35gys)
+* [Sprint German Butterball research report out - GSA only](https://docs.google.com/presentation/d/1RLJubqKBGwCEjO5s-qBSAmDw3p0mdO7g_JSKtazTqig/edit)
+
 
 
