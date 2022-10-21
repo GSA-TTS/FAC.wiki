@@ -1,4 +1,4 @@
-We will be updating this page frequently as we learn more. So far we've met with auditors and agency audit resolution Officials. We'll be talking with auditees in early May, 2022. 
+We'll be updating this page as we learn more. So far we've met with auditors, auditees, and agency audit resolution officials.
 
 ## Auditees
 
