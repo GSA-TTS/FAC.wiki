@@ -2,11 +2,34 @@ We'll be updating this page as we learn more. So far we've met with auditors, au
 
 ## Auditees
 
-**As a non-tribal auditee**, I need an easy, intuitive, and secure way to share required information (Form SF-SAC, SEFA) about my federal awards with auditors, awarding agencies, _and the public_ so that I can focus on carrying out my organization's mission rather than on compliance activities.  
+### Role
 
-**As a tribal auditee**, I need an easy, intuitive, and secure way to share required information (Form SF-SAC, SEFA) about my federal awards with auditors and awarding agencies so that I can focus on carrying out my organization's mission rather than on compliance activities. 
+**As a non-tribal auditee**, I need an easy, intuitive, and secure way to share required information about my federal awards with awarding agencies, _and the public_ so that I can focus on carrying out my organization's mission rather than on compliance activities.  
+
+**As a tribal auditee**, I need an easy, intuitive, and secure way to share required information about my federal awards with awarding agencies so that I can focus on carrying out my organization's mission rather than on compliance activities. 
 
 Tribal Nations and Native Organizations have exemptions to the public presentation of  their data, and their audits need to be handled in specific ways in the FAC.
+
+### Goals
+* Making prudent financial decisions for my entity
+* Remaining compliant and eligible for future funding
+* Making financial reporting processes efficient and smooth.
+* Ensuring that my entity uses funds honestly and ethically
+
+### Common FAC tasks
+* Certify submissions created by my auditor(s)
+* Review key details in the uploaded audit report to make sure it’s right one
+* Search for my entity’s past few years’ audit  submissions
+* Search for audit reports submitted by entities like mine so that I can:
+  -  find out what kind of awards they are getting
+  - find out what kind of budget they’re working with
+  - get ideas about how to report my own entity’s audit
+
+### Pain Points
+* I only visit the FAC once a year, and I feel like I have to relearn things every time.
+* I’m not always sure what my part in the process is and how I know that I’m “done.”
+* Ensuring that my entity’s single audit is submitted to the FAC feels like overhead work that costs me time and money that would be better spent on other things. 
+
 
 ## Auditors
 ### Role
