@@ -31,6 +31,7 @@
 * [Sprint Adirondack research report out - GSA only](https://docs.google.com/document/d/1iuulBIkgRPeQKIinTN23B2pIOx17zvhzKe_2KwbxBCA/edit)
 * [Sprint Black Champion research report out - GSA only](https://docs.google.com/document/d/1QzHttmI8x3hJP28LZFS2_eyAeuJEMdy6ll5uIwScdXo/edit#heading=h.gcx7kvu35gys)
 * [Sprint German Butterball research report out - GSA only](https://docs.google.com/presentation/d/1RLJubqKBGwCEjO5s-qBSAmDw3p0mdO7g_JSKtazTqig/edit)
+* [Auditee research report out - GSA only](https://docs.google.com/presentation/d/1NHdDjMgkirOteJoAG3ClgSs_V98c9svQ2MK25s5UU6Q/edit#slide=id.g16f0bdd5840_0_30)
 
 
 
