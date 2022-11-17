@@ -21,6 +21,7 @@
 
 **Design**
 * [Design onboarding](https://github.com/GSA-TTS/FAC/wiki/Design-documentation)
+* [Design research documentation](https://github.com/GSA-TTS/FAC/wiki/Design-research)
 * [Federal single audit journey maps](https://app.mural.co/t/gsa6/m/gsa6/1558028931772/f8add22929beb592a3fd97fd344b3d7631fd0d29?sender=melissabraxton2796)
 * [User roles, goals, common tasks, and pain points](https://github.com/GSA-TTS/FAC/wiki/User-roles-and-key-epics)
 * [Detailed UX flows > Mural](https://app.mural.co/t/gsa6/m/gsa6/1654109929324/5da173ea5f7ba75104e4e624451e58496a7164c8?wid=0-1654112955143&sender=melissabraxton2796)
