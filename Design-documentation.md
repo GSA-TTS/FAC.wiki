@@ -8,7 +8,7 @@ These are the design practices that have been guiding our work:
 
 **Low-fi works:** A goal in our early work was to get something down so that we could start talking about it and mark it up with questions. We relied on stock styles to move quickly, left sections blank to open them up for conversation, and were open about what questions we had. We could probably have even done lower-fi work!
 
-**Bring design work to bear on product and engineering decision making: **We surface frictions and unknowns by regularly sharing design work with teammates and creating space for people to review, comment, discuss, and contribute. Designers also provide timely answers to questions from engineering and product by monitoring GitHub and offer insights and when we notice dependencies.
+**Bring design work to bear on product and engineering decision making:** We surface frictions and unknowns by regularly sharing design work with teammates and creating space for people to review, comment, discuss, and contribute. Designers also provide timely answers to questions from engineering and product by monitoring GitHub and offer insights and when we notice dependencies.
 
 ## Onboarding for FAC designers
 
