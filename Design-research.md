@@ -9,9 +9,9 @@ Here's what we've done so far:
 
 | When we did the research | Who we talked to | Research plan | Research report |
 | ------------- | ---------------------------- | ------------- | --------------- |
-| April 2022 | Auditors  | Content Cell  | Content Cell  | 
-| May 2022 | Agency audit resolution officials | Content Cell  | Content Cell  | 
-| June 2022  | Auditors  | Content Cell  | Content Cell  | 
-| October 2022  | Auditees  | Content Cell  | Content Cell  | 
+| April 2022 | Auditors  | [research plan](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditor-research-plan--2022-04.pdf)  | [research report](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditor-research-report--2022-04.pdf)  | 
+| May 2022 | Agency audit resolution officials | [research plan](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/agency-research-plan--2022-05.pdf)   | [research report](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/agency-research-report--2022-05.pdf)  | 
+| June 2022  | Auditors  | [research plan](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditor-research-plan--2022-06.pdf)   | [research report](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditor-research-report--2022-06.pdf)  | 
+| October 2022  | Auditees  | [research plan](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditee-research-plan--2022-10.pdf)   | [research report](https://github.com/GSA-TTS/FAC/blob/add-design-research-docs-renamed/docs/design-research-documentation/auditee-research-report--2022-10.pdf)  | 
 
 
