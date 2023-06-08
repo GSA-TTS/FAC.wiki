@@ -6,7 +6,6 @@ Before we put a new repository into use:
 * Configure a [protected main branch](https://help.github.com/articles/about-protected-branches/) (CM-9).
 * Enable "Require pull request reviews before merging"
 * Enable "Require status checks to pass before merging"
-* Enable "Require branches to be up to date before merging"
 * Enable "Include administrators"
 * Configure permissions (main) (CM-3):
     * Admin for [@fac-admins](https://github.com/orgs/GSA-TTS/teams/fac-admins).
